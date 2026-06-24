@@ -1,0 +1,24 @@
+{
+  "name": "esport-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:admin": "cd admin-dashboard && npm run dev",
+    "dev:landing": "cd landing-page && npm run dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.3.4",
+    "vite": "^8.0.12"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.3.4",
+    "@capacitor/app": "^8.1.0",
+    "@supabase/supabase-js": "^2.106.2",
+    "playwright": "^1.60.0",
+    "ws": "^8.21.0"
+  }
+}
